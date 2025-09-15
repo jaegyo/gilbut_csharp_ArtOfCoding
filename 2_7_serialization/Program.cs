@@ -14,8 +14,6 @@ class Program
             Value = "bbb",
             Temp = "ccc", // 직렬화에서 제외
         };
-        // obj.Value = "hello";
-        // obj.Address = "ddd";
 
         DataContractJsonSerializer serializer = new DataContractJsonSerializer(typeof(SampleSerializableClass));
 
