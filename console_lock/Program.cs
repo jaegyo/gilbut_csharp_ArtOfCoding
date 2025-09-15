@@ -16,7 +16,8 @@ class Program
 
 class A
 {
-    public static void hello(){
+    public static void hello()
+    {
         Console.WriteLine("hello world!");
     }
 }

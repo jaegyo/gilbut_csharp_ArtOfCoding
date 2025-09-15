@@ -6,7 +6,7 @@
         <RootNamespace>_1_1_var</RootNamespace>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
-        <StartupObject>_1_1_var.Program3</StartupObject>
+        <StartupObject>_1_1_var.Program</StartupObject>
     </PropertyGroup>
 
     <ItemGroup>

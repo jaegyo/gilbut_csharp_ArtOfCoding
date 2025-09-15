@@ -21,7 +21,6 @@ class Program
             { "bbb", _ => Console.WriteLine("bbb") },
         };
 
-
         // Console.Out : TextWrite instance
         // Console.Writeline() 가 내부적으로 사용하는 출력대상. 
         foreach (var item in dic.Values) item(Console.Out);
@@ -58,7 +57,7 @@ class Program3
             { "square", x => { Console.WriteLine($"{x}^2 : {x * x}"); } },
             { "double", x => { Console.WriteLine($"{x}*2 : {x * 2}"); } },
         };
-        
+
         // action 실행
         // actions["print"](1);
         // actions["square"](2);
@@ -67,6 +66,5 @@ class Program3
         // dictionary에서 key를 찾아서 action 실행. 
         if (actions.TryGetValue("print", out var action)) action(4);
         else Console.WriteLine("errror : key not found");
-
     }
 }

@@ -12,7 +12,7 @@ class Program
         // // 1안
         // convert(ref s);     // ref 
         // Console.WriteLine(s);
-        
+
         // 2안
         convert1(s, out string _out);
         Console.WriteLine(_out);

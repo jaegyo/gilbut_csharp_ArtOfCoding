@@ -4,7 +4,7 @@ class Program
 {
     // for
     // foreach 순차접근. 
-    
+
     // for 특정 조건이 성립할 때까지 반복, 순차적으로 접근
     //     컬렉션의 경우. 마지막 데이터를 가져올때 시간이 오래 걸린다.
     //     - index 를 하나씩 증가
@@ -15,8 +15,8 @@ class Program
     //     - 다음 데이터 주세요. 
     // 따라서.
     // 임의접근이 불가능한 컬렉션의 경우, foreach 구문 사용. 
-    
-    
+
+
     static void Main(string[] args)
     {
         // range() 정수 시퀸스 발생
@@ -34,25 +34,28 @@ class Program
                 Task.Delay(500).Wait(); // 무거운 업무를 가상.
                 return true;
             });
-        
+
         // 1안과 2안 간의 10배 정도 차이남.
         // foreach구문을 믿고 쓰자. 
-        
+
         var start = DateTime.Now;
-        
+
         // 1안 - 22.977
         // ElementAt 시퀀스에서 지정된 index의 요소를 반환.
-        for(int i = 0; i < heavyQuery.Count(); i++) Console.Write(heavyQuery.ElementAt(i));
+        for (int i = 0; i < heavyQuery.Count(); i++) Console.Write(heavyQuery.ElementAt(i));
         Console.WriteLine($"\n소요시간 :{DateTime.Now - start}");
         Console.WriteLine();
-     
-        // 1-1안
+
+        #region // 1-1안
+
         start = DateTime.Now;
         var enumerator = heavyQuery.GetEnumerator();
-        for (;enumerator.MoveNext();) Console.Write(enumerator.Current);
+        for (; enumerator.MoveNext();) Console.Write(enumerator.Current);
         Console.WriteLine($"소요시간 : {DateTime.Now - start}");
         Console.WriteLine();
-        
+
+        #endregion
+
         // 2안 = 2.556
         // IEnumerable
         start = DateTime.Now;
@@ -72,7 +75,7 @@ class Program2
         });
         var start = DateTime.Now;
         var enumerator = heavyQuery.GetEnumerator();
-        for (;enumerator.MoveNext();) Console.Write(enumerator.Current);
+        for (; enumerator.MoveNext();) Console.Write(enumerator.Current);
         Console.WriteLine($"소요시간 : {DateTime.Now - start}");
     }
 }

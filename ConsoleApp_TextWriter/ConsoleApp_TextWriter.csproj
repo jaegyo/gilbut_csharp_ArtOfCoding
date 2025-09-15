@@ -8,7 +8,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <Content Include="bin\Debug\net9.0\output.txt" />
+        <Content Include="bin\Debug\net9.0\output.txt"/>
     </ItemGroup>
 
 </Project>
