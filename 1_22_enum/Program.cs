@@ -16,9 +16,10 @@ class Program
                 break;
             case Age.adult:
                 Console.WriteLine("Adult");
-                
+
                 break;
         }
+
         switch (sex)
         {
             case Sex.male:
@@ -28,7 +29,6 @@ class Program
                 Console.WriteLine("Female");
                 break;
         }
-
     }
 }
 
@@ -43,4 +43,3 @@ enum Age
     child,
     adult,
 }
-

@@ -7,6 +7,5 @@ class Program
         string x = "123x";
         int.TryParse(x, out int z);
         Console.WriteLine(z);
-        
     }
 }

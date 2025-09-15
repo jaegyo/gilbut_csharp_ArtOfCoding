@@ -4,7 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        Me me = new Me();       // me instance를 만들고. 
+        Me me = new Me(); // me instance를 만들고. 
         Money jigap = me.jigap; // me jigap을 money에 할당.
     }
 }
@@ -27,6 +27,6 @@ class Me : Money
 
     public void OnSubway()
     {
-        if(MoneyInPocket < 100) Console.WriteLine("돈이 모자라.");
+        if (MoneyInPocket < 100) Console.WriteLine("돈이 모자라.");
     }
 }

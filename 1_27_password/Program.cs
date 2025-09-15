@@ -1,5 +1,4 @@
-﻿
-namespace _1_27_password;
+﻿namespace _1_27_password;
 
 class Program
 {

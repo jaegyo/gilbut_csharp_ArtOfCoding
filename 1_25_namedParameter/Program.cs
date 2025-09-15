@@ -12,7 +12,7 @@ class Program
         dumpPersons(para2: tmp);
     }
 
-    private static void dumpPersons(Person para0=null, Person para1=null, Person para2 = null)
+    private static void dumpPersons(Person para0 = null, Person para1 = null, Person para2 = null)
     {
         Console.WriteLine($"para0 : [{para0}], para1 : [{para1}], para2 : [{para2}]");
     }

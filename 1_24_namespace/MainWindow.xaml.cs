@@ -8,6 +8,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
+
 // using System.Windows.Shapes;
 
 namespace _1_24_namespace;
@@ -27,5 +28,4 @@ public partial class MainWindow : Window
         // system.io
         var fullPath = Path.Combine("C:\\a", "b.txt");
     }
-    
 }

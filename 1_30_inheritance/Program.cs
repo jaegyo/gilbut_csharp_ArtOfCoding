@@ -15,7 +15,7 @@ internal class WildDog
     public static WildDog Create()
     {
         Console.WriteLine("new WildDog Instance 생성.");
-        return new  WildDog();
+        return new WildDog();
     }
 
     public void sit()
