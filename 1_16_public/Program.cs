@@ -6,8 +6,8 @@ class Program
 {
     static void Main(string[] args)
     {
-        var p = new  Product();
-        
+        var p = new Product();
+
         // 오래 구조는 맘에 안드는 구조..
         p.Length = 1;
         Console.WriteLine(p.Length);
