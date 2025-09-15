@@ -21,10 +21,6 @@ class Program
 
         // stream
         using (Stream stream = new FileStream("sample.json", FileMode.Create))
-        {
-            serializer.WriteObject(stream, obj);
-        }
-
         // memoryStream - console 출력을 위해 사용. 
         using (var ms = new MemoryStream())
         {
@@ -34,7 +30,7 @@ class Program
             Console.WriteLine("콘솔 출력 ---");
             Console.WriteLine(json);
 
-            // stream.Write(Encoding.UTF8.GetBytes(json),0,json.Length);
+            stream.Write(Encoding.UTF8.GetBytes(json),0,json.Length);
         }
 
 
