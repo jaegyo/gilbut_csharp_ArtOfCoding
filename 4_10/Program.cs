@@ -8,11 +8,24 @@ class Program
         int count = 0;
         for (int i = 0; i < 10; i++)
         {
-            foreach (var item in Enumerable.Range(0, 128).Select(c => (char)c))
+            // 430 files. 1.15
+            // foreach (var item in Enumerable
+            //              .Range(0, 128)
+            //              .Select(c => (char)c)
+            //         )
+            
+            // 20 files. 0.834
+            foreach (var item in Enumerable
+                         .Range(0, 128)
+                         .Select(c => (char)c)
+                         .Except(Path.GetInvalidFileNameChars()))   // 무효한 데이터 제외
+                                                                    // 무효한 데이터는 처음부터 제외
             {
+                // file을 생성하는 데 예외가 발생한다???
+                // 예외처리는 무겁다. 
                 try
                 {
-File.WriteAllText(item.ToString(), "<UNK>");
+                    File.WriteAllText(item.ToString(), "<UNK>");
                 }
                 catch (Exception e)
                 {
